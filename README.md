@@ -22,7 +22,6 @@ Git • Neovim • Jupyter • VS Code
 - Métodos numéricos
 - Aprendizaje automático
 - Optimización matemática
-- Sistemas criptográficos
 
 ## Actualmente
 
