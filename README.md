@@ -7,7 +7,6 @@ Estudio Matemáticas Puras con interes en:
 - Matemáticas aplicadas
 - Geometría diferencial
 - Álgebra lineal
-- Criptografía y encriptación
 
 Me gusta combinar herramientas computacionales con modelos matemáticos para analizar datos, resolver problemas y explorar estructuras matemáticas.
 
